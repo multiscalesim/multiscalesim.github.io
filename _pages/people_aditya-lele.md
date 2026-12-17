@@ -1,6 +1,6 @@
 Dr. Aditya Dilip Lele uses his expertise in multi-scale simulations (from atomistic to continuum), with a focus on the atomistic scale, to understand and model novel sustainable processes and materials.
 
-**Research interests:** Multi-scale simulations, Atomistic simulations, Reactive non-equilibrium processes
+**Research Interests:** Multi-Scale Simulations, Atomistic Simulations, Reactive Non-Equilibrium Processes
 
 **Education**
 - Postdoc, Princeton University (2024)
